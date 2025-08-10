@@ -1,0 +1,11 @@
+/// @description Get knockback
+
+if (state != player_states.KNOCKBACK) {
+	state = player_states.KNOCKBACK;
+	knockback_duration = 30;
+	knockback_direction = directions.LEFT;
+}
+
+with (other) {
+	instance_destroy();
+}

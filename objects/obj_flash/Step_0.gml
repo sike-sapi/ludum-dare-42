@@ -1,0 +1,3 @@
+/// @description Decrease duration
+
+duration--;

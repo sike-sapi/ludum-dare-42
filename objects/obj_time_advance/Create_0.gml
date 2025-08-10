@@ -1,0 +1,2 @@
+/// @description Init
+paused = false;

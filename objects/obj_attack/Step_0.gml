@@ -1,0 +1,13 @@
+/// @description Destroy self after animation plays
+
+if (time.paused) {
+	image_speed = 0;
+	exit;
+} else {
+	image_speed = anim_speed;
+}
+
+if (image_index > image_number - 1) {
+	// We have reached the final frame, destroy self
+	instance_destroy(id);
+}
